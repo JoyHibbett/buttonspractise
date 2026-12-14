@@ -71,7 +71,7 @@ public class AudioManager : MonoBehaviour
         if (Keyboard.current.digit2Key.wasPressedThisFrame)
         {
             //play a clip when a key is pressed
-            AudioManager.instance.PlayClip(Sounds.beep, 1.0f, true, AudioChannel.Sfx);
+            AudioManager.instance.PlayClip(Sounds.beep, 1.0f, false, AudioChannel.Sfx);
         }
         if (Keyboard.current.digit3Key.wasPressedThisFrame)
         {
