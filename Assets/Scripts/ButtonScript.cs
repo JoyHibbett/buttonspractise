@@ -7,9 +7,20 @@ public class ButtonScript : MonoBehaviour
 {
     public TMP_Text buttonText;
 
-    public void ButtonMethod()
+    public void LoadLevel1()
     {
-        buttonText.text = "Clicked!";
         SceneManager.LoadScene("Level 1");
     }
+
+    public void LoadLevel2()
+    {
+        SceneManager.LoadScene("Level 2");
+    }
+
+    public void LoadFrontend()
+    {
+        SceneManager.LoadScene("Frontend");
+    }
+
+
 }
